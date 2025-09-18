@@ -1,0 +1,32 @@
+/* General */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{display:flex;min-height:100vh;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;}
+
+/* Sidebar */
+.sidebar{width:220px;background:rgba(0,0,0,0.3);backdrop-filter:blur(10px);padding:20px;display:flex;flex-direction:column;}
+.sidebar h2{margin-bottom:30px;text-align:center;color:#ffe57f;}
+.sidebar a{text-decoration:none;color:#fff;padding:12px;margin:5px 0;border-radius:10px;transition:0.3s;}
+.sidebar a:hover{background:#ffe57f;color:#333;}
+
+/* Main Area */
+.main{flex:1;padding:30px;overflow-y:auto;}
+.card{background:rgba(255,255,255,0.1);backdrop-filter:blur(12px);padding:20px;border-radius:20px;margin-bottom:20px;box-shadow:0 6px 20px rgba(0,0,0,0.3);}
+.card h3{margin-bottom:15px;color:#ffe57f;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;}
+.stat{background:rgba(255,255,255,0.15);padding:15px;border-radius:15px;text-align:center;}
+.stat h4{font-size:1.5rem;color:#90ee90;}
+
+/* Buttons & Input */
+.btn{width:100%;padding:12px;margin-top:10px;background:#ffe57f;border:none;border-radius:10px;font-weight:bold;color:#333;cursor:pointer;}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 12px rgba(255,229,127,0.5);}
+.input-group{margin:15px 0;}
+.input-group label{display:block;margin-bottom:5px;color:#fff;}
+.input-group input{width:100%;padding:10px;border-radius:8px;border:none;outline:none;background:rgba(255,255,255,0.9);color:#333;}
+
+/* Login Page */
+.login-body{display:flex;justify-content:center;align-items:center;}
+.login-container{background:rgba(255,255,255,0.1);padding:40px;border-radius:20px;text-align:center;backdrop-filter:blur(12px);width:320px;}
+.login-container h1{margin-bottom:20px;color:#ffe57f;}
+.note{margin-top:10px;font-size:0.9rem;color:#ddd;}
